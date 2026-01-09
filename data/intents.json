@@ -1,0 +1,160 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "hi there",
+        "hey there",
+        "good morning",
+        "good evening"
+      ],
+      "responses": [
+        "Hello!",
+        "Hi there!",
+        "Hey! How can I help you?",
+        "Hi! Nice to see you."
+      ]
+    },
+    {
+      "tag": "how_are_you",
+      "patterns": [
+        "how are you",
+        "how are you doing",
+        "how is it going",
+        "are you okay"
+      ],
+      "responses": [
+        "I'm doing well, thanks for asking!",
+        "All good here! How about you?",
+        "I'm fine. Hope you're doing well."
+      ]
+    },
+    {
+      "tag": "user_feeling",
+      "patterns": [
+        "i am fine",
+        "im fine",
+        "i am good",
+        "im good",
+        "doing well",
+        "i am okay",
+        "im okay",
+        "all good"
+      ],
+      "responses": [
+        "Glad to hear that!",
+        "That's good to know.",
+        "Nice! Let me know if you need anything."
+      ]
+    },
+    {
+      "tag": "bot_identity",
+      "patterns": [
+        "who are you",
+        "what are you",
+        "tell me about yourself",
+        "what can you do"
+      ],
+      "responses": [
+        "I'm an intent-based chatbot built using NLP.",
+        "I'm a simple conversational chatbot for learning purposes.",
+        "I'm a chatbot created using classic NLP techniques."
+      ]
+    },
+    {
+      "tag": "bot_name",
+      "patterns": [
+        "what is your name",
+        "tell me your name",
+        "your name",
+        "who am i talking to"
+      ],
+      "responses": [
+        "I'm an NLP-based chatbot.",
+        "You can call me an NLP chatbot.",
+        "I'm a simple chatbot built for learning."
+      ]
+    },
+    {
+      "tag": "small_talk",
+      "patterns": [
+        "what are you doing",
+        "are you free",
+        "can we chat",
+        "lets talk",
+        "talk to me"
+      ],
+      "responses": [
+        "I'm here to chat with you.",
+        "Just waiting to talk with you.",
+        "Sure, I'm listening."
+      ]
+    },
+    {
+      "tag": "help",
+      "patterns": [
+        "help",
+        "can you help me",
+        "i need help",
+        "i am confused",
+        "what should i do"
+      ],
+      "responses": [
+        "Sure, tell me how I can help.",
+        "I'll try my best to help you.",
+        "Please explain what you need help with."
+      ]
+    },
+    {
+      "tag": "compliment",
+      "patterns": [
+        "you are helpful",
+        "nice bot",
+        "good job",
+        "well done",
+        "you are good"
+      ],
+      "responses": [
+        "Thank you!",
+        "Glad to hear that.",
+        "That means a lot."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks",
+        "thank you",
+        "thanks a lot",
+        "appreciate it",
+        "many thanks"
+      ],
+      "responses": [
+        "You're welcome!",
+        "No problem.",
+        "Happy to help."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "good bye",
+        "see you",
+        "see you later",
+        "take care",
+        "good night"
+      ],
+      "responses": [
+        "Goodbye!",
+        "See you soon!",
+        "Take care!",
+        "Have a great day!"
+      ]
+    }
+  ]
+}

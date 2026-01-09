@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>NLP Chatbot</title>
+</head>
+<body>
+    <h2>Chatbot</h2>
+    <div id="chat"></div>
+
+    <input id="message" placeholder="Type a message..." />
+    <button onclick="sendMessage()">Send</button>
+
+    <script>
+        async function sendMessage() {
+            const input = document.getElementById("message");
+            const message = input.value;
+
+            const response = await fetch("/chat", {
+                method: "POST",
+                headers: {"Content-Type": "application/json"},
+                body: JSON.stringify({message})
+            });
+
+            const data = await response.json();
+            document.getElementById("chat").innerHTML +=
+                "<p><b>You:</b> " + message + "</p>" +
+                "<p><b>Bot:</b> " + data.reply + "</p>";
+
+            input.value = "";
+        }
+    </script>
+</body>
+</html>
