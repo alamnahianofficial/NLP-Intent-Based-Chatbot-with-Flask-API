@@ -1,0 +1,4 @@
+__pycache__/
+model.pkl
+vectorizer.pkl
+test_api.py
